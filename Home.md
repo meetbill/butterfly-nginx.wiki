@@ -4,6 +4,7 @@ Welcome to the butterfly_nginx wiki!
 docker pull nginx
 
 配置文件：/etc/nginx/nginx.conf
+静态文件目录：/usr/share/nginx/html
 
 ```
 
