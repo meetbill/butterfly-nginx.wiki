@@ -7,6 +7,7 @@
 * [正确做法](#正确做法)
 * [其他](#其他)
     * [nginx 中，$request_uri 和 $uri 的区别](#nginx-中request_uri-和-uri-的区别)
+* [传送门](#传送门)
 
 <!-- vim-markdown-toc -->
 
@@ -83,3 +84,7 @@ The same as $uri.
 同 $uri.
 ```
 说白了，就是一个带参数，一个不带参数
+
+## 传送门
+
+[nginx 中 index 指令要注意的事项](https://haobook.readthedocs.io/zh_CN/latest/personal/ligang/nginx_cmd_index.html)
