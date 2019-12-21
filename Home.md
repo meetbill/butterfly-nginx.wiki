@@ -30,6 +30,6 @@ CMD ["nginx", "-g", "daemon off;"]
 /auth/ssologin ------------------# 单点登录接口
 
 # 普通登录
-/auth/verification ------------- # 校验 jwt token ，此处验证失败时返回 401（此处在 Angulr 上进行捕获 https://github.com/meetbill/pine-Angulr ）由 Angulr 跳转到 login 界面
+/auth/verification ------------- # 校验 jwt token ，此处验证失败时返回 401（此处在 butterfly-fe 上进行捕获 https://github.com/meetbill/butterfly-fe ）由前端跳转到 login 界面
 /auth/login ---------------------# 普通登录接口
 ```
