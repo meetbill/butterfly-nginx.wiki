@@ -59,6 +59,9 @@ location = /index.html {
     # 首页处理
     root  ../templates;
 }
+location = /favicon.ico {
+    root  ../templates;
+}
 ```
 > * (1) 处理 request_uri 结尾为 '/' 的请求，寻找到 '= /' location
 > * (2) 对 index 指令配置的多个文件做顺序查找，看文件是否存在
