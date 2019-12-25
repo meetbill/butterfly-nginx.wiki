@@ -8,6 +8,7 @@
 * [FAQ](#faq)
     * [auth_request 是否可以直接将响应直接返回给客户端](#auth_request-是否可以直接将响应直接返回给客户端)
     * [Nginx auth_request 如何处理程序访问 POST 请求体？](#nginx-auth_request-如何处理程序访问-post-请求体)
+* [传送门](#传送门-1)
 
 <!-- vim-markdown-toc -->
 
@@ -86,3 +87,7 @@ auth_request 模块总是用空缓冲区替换 POST 主体。
 auth 子请求是通过 HTTP GET 方法发送的，而不是 POST. 由于 GET 没有  body， body 被丢弃
 
 [Nginx auth_request handler accessing POST request body?](https://stackoverflow.com/questions/40645270/nginx-auth-request-handler-accessing-post-request-body)
+
+## 传送门
+
+[官方文档](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-subrequest-authentication/)
