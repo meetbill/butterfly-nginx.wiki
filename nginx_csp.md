@@ -28,3 +28,7 @@ script-src  用于控制浏览器加载页面js的范围。其对应指令值含
 
 添加 CSP，开启后查看页面是否有混乱现象
 
+
+# 传送门
+http://www.ruanyifeng.com/blog/2016/09/csp.html
+
