@@ -28,6 +28,18 @@ script-src  用于控制浏览器加载页面js的范围。其对应指令值含
 
 添加 CSP，开启后查看页面是否有混乱现象
 
+# 3 开启
+
+> nginx
+```
+server {
+...
+add_header Content-Security-Policy "object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'report-sample' *.xxx.com:* blob:; report-uri https://report-uri.baidu.com/report?app=yiqiu;";
+...
+}
+```
+xxx.com 是当前网站的域名
+
 
 # 传送门
 http://www.ruanyifeng.com/blog/2016/09/csp.html
