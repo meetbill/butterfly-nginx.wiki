@@ -68,6 +68,12 @@ location = /favicon.ico {
 > * (3) 如果存在，就结束查找过程，把这个文件附加到请求的 request_uri 后面，并且发起一个内部的 redirect
 > * (4) 指向到 '= /index.html' location
 
+如果要往后端服务请求时添加固定 token 到 header 中时可以使用
+
+```
+proxy_set_header  xxx-token        "xxx";
+```
+
 ## 其他
 ### nginx 中，$request_uri 和 $uri 的区别
 
