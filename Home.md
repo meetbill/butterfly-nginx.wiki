@@ -8,7 +8,7 @@ docker pull nginx
 
 ```
 
-> Dockerfile
+> Dockerfile:1.17.6
 ```
 # https://github.com/nginxinc/docker-nginx/blob/master/stable/alpine/Dockerfile
 FROM nginx:latest
