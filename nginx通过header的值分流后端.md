@@ -3,7 +3,8 @@
 server {  
         listen 80;  
         charset utf-8;  
-        underscores_in_headers on;  
+        underscores_in_headers on; 
+        access_log  /var/log/nginx/host.access.log  main; 
         location / {  
             root    html;  
             index index.html index.htm;   
